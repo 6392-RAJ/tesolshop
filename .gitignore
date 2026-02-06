@@ -1,0 +1,10 @@
+/vendor/
+/node_modules/
+/.env
+.env
+/storage/*
+!storage/app/public/
+/storage/app/public/*
+bootstrap/cache/*
+softfix_proacademy.sql
+resources.zip
